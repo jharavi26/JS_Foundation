@@ -8,6 +8,11 @@ Types of Error :-
 2.Logical Error :-Errors in the logic of the program, leading to incorrect behavior but no explicit error messages.
 3.Runtime Error :-Errors that occur during the execution of the script.
 
+// try - contains code that might throw an error.
+// catch: runs if an error occurs in the try block. It receives the error object.
+// finally: runs afterward whether an error occurred or not—useful for cleanup.
+
+
 try {
   // code that may throw an error
 } catch (err) {

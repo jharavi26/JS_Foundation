@@ -4,10 +4,10 @@
 
 // A function can be declared or created in couple of ways:
 
-// // 1. Declaration function :-
-// // 2. Expression function :- A function can also be assigned to a variable.
-// // 3. Anonymous function :-Anonymous function or without name
-// // 4. Arrow function :-Arrow function uses arrow instead of the keyword function to declare a function. 
+// 1. Declaration function :-
+// 2. Expression function :- A function can also be assigned to a variable.
+// 3. Anonymous function :-Anonymous function or without name
+// 4. Arrow function :-Arrow function uses arrow instead of the keyword function to declare a function. 
 
 // function square() {
 //     let num =4;
@@ -38,9 +38,9 @@
 //   console.log(sumArrayValues(numbers));
 
 
-// // Expression functions are anonymous functions. 
-// //After we create a function without a name and we assign it to a variable. 
-// //To return a value from the function we should call the variable.
+// Expression functions are anonymous functions. 
+// After we create a function without a name and we assign it to a variable. 
+// To return a value from the function we should call the variable.
 
 // const anonymousFun = function() {
 //     console.log('I am an anonymous function and my value is stored in anonymousFun');

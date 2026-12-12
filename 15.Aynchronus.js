@@ -6,6 +6,7 @@
 // 3.Promise.all() :-Waits for all promises to resolve (or any to reject).
 // 4.Promise.race():-Waits for the first promise to settle (either resolved or rejected).
 // 5.Promise.allSettled():- Waits for all promises to settle, regardless of resolve or reject.
+// 6.Promise.any():- Waits for the first promise to resolve, ignoring rejections.
 
 
 

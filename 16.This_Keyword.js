@@ -61,7 +61,7 @@ const user3 = {
   name : "ravi",
   age : 27,
   greet : function(){
-        function inner{
+        function inner(){
           console.log(this.name)
         }
         inner();
@@ -177,7 +177,7 @@ Function.prototype.myBind = function(context = {}, ...args){
   }
 
   context.fn = this;
-   return function(...newArgs){                   // here we are returning a new function that can be called later. This new function will have the same context and arguments as the original function.
+   return function(...newArgs){               // here we are returning a new function that can be called later. This new function will have the same context and arguments as the original function.
     context.fn(...args, ...newArgs)
    };
 };

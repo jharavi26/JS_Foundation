@@ -52,10 +52,10 @@ const four4values = Array(6).fill(4)   // it creates 4 element values filled wit
 console.log(four4values)               //     [4, 4, 4, 4, 4, 4] 
 
 
-const array = [1, 2, 3, 4, 5];
-const splicedArray = array.splice(1, 2, 6, 7);        // removes [2, 3] and inserts [6, 7]
+const array1 = [1, 2, 3, 4, 5];
+const splicedArray = array1.splice(1, 2, 6, 7);        // removes [2, 3] and inserts [6, 7]
 console.log(splicedArray);                             // [2, 3] (elements removed)
-console.log(array);                             //     [1,6,7,4,5 ]
+console.log(array1);                             //     [1,6,7,4,5 ]
 
 array.push(8);                                 // Push: adding item in the end. 
 console.log(array);         

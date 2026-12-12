@@ -1,12 +1,12 @@
-// // In programming languages to carry out repetitive task we use different kinds of loops.
-// // Here are the types of loops in JavaScript:
+// In programming languages to carry out repetitive task we use different kinds of loops.
+// Here are the types of loops in JavaScript:
 
-// // 1.for loop
-// // 2.while loop
-// // 3.do...while loop
-// // 4.for...in loop
-// // 5.for...of loop
-// // 6.forEach() method (specific to arrays)
+// 1.for loop
+// 2.while loop
+// 3.do...while loop
+// 4.for...in loop
+// 5.for...of loop
+// 6.forEach() method (specific to arrays)
 
 // for(let i = 1; i<=6; i++){
 //     console.log(i)
@@ -20,7 +20,7 @@
 
 // console.log(sum)  // 15
 
-// // while Loop
+// while Loop
 
 // let i = 0
 // while (i <= 5) {
@@ -29,7 +29,7 @@
 // }
 
 
-// // do while loop 
+// do while loop 
 
 // let j = 0
 // do {
@@ -38,8 +38,8 @@
 // } while (j <5)             // 0,1,2,3,4
 
 
-// // for of Loop    
-// // for (const element of arr)
+// for of Loop    
+// for (const element of arr)
 
 // const webTechs = [
 //   'HTML',
@@ -56,9 +56,9 @@
 // }
 
 
-// // For in loop :-This loop is typically used to iterate over the indices or properties of an object.
+// For in loop :-This loop is typically used to iterate over the indices or properties of an object.
 
-// // For each Lop :-This is an array method that executes a given function on each element of the array. It's more functional in style and doesn't require an explicit loop.
+// For each Lop :-This is an array method that executes a given function on each element of the array. It's more functional in style and doesn't require an explicit loop.
 
 // const arr = [10, 20, 30];
 // arr.forEach((value, index) => {
@@ -66,7 +66,7 @@
 // });
  
 
-// // Break Keyward :- Break is used to interrupt a loop.
+// Break Keyward :- Break is used to interrupt a loop.
 // for(let i = 0; i <= 5; i++){
 //   if(i == 3){
 //     break                //0,1,2
@@ -75,7 +75,7 @@
 // }
 
 
-// // Continue :- We use the keyword continue to skip a certain iterations.
+// Continue :- We use the keyword continue to skip a certain iterations.
 
 // for(let i = 0; i <= 5; i++){
 //   if(i == 3){
